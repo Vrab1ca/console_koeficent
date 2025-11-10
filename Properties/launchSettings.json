@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "console_koeficent": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
